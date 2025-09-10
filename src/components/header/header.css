@@ -1,0 +1,25 @@
+.header{
+    margin: 0;
+    
+}
+.header_container{
+    width: 500px;
+    
+    text-align: center;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.header_title{
+    margin: 0;
+    padding: 10px;
+    color: #807016;
+}
+
+.header_subtitle{
+    margin: 0;
+    padding: 10px;
+    color: #807016;
+}
+
+
+
